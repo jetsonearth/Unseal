@@ -1,0 +1,21 @@
+{
+  "name": "unseal",
+  "version": "0.1.0",
+  "description": "Study-first transcript CLI for YouTube and Bilibili.",
+  "type": "module",
+  "bin": {
+    "unseal": "./src/cli.js",
+    "unseal-transcript": "./src/cli.js",
+    "seal": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@clack/prompts": "^1.2.0"
+  }
+}
